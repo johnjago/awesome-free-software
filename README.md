@@ -50,8 +50,10 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [LMMS](https://lmms.io/) - Complete digital audio workstation. ([GNU GPLv2+](https://github.com/LMMS/lmms/blob/master/LICENSE.txt))
 - [mStream](http://mstream.io/) - Suite of software for syncing and streaming music across multiple devices. ([GNU GPLv3](https://github.com/IrosTheBeggar/mStream/blob/master/LICENSE))
 - [Nuclear Music Player](https://nuclear.js.org/) - Streaming music player that finds music from free sources automatically. ([GNU AGPLv3](https://github.com/nukeop/nuclear/blob/master/LICENSE))
+- [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Per-app audio routing for Windows with a visual routing canvas and per-route volume limits. ([GNU GPLv3](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE))
 
 ### Command Line Tools
+
 
 - [asciinema](https://asciinema.org/) - Terminal session recorder. ([GNU GPLv3](https://github.com/asciinema/asciinema/blob/develop/LICENSE))
 - [Clipboard](https://github.com/Slackadays/Clipboard) - Cut, copy, and paste anything, anywhere, all from the command line. ([GNU GPLv3](https://github.com/Slackadays/Clipboard/blob/main/LICENSE))
