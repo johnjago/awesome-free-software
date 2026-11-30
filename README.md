@@ -132,6 +132,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 - [Electrum](https://electrum.org) - Lightweight Bitcoin client that provides wallet recovery, decentralized servers, and offline storage. ([MIT](https://github.com/spesmilo/electrum/blob/master/LICENCE))
 - [GNU Taler](https://taler.net) - Cash-like system for online payments. ([GNU GPL](https://taler.net/en/developers.html))
+- [SepaPain001Sheet](https://github.com/hanzili/sepa-pain001-iban-xml-cli) - Offline zero-dependency Node.js CLI for generating ISO 20022 SEPA Credit Transfer XML (pain.001.001.03 & EPC 2025/2026 pain.001.001.09) with 36-country IBAN Mod-97 and BIC validation. ([MIT](https://github.com/hanzili/sepa-pain001-iban-xml-cli/blob/main/LICENSE))
 
 ### Scientific Work
 
