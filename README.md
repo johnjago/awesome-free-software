@@ -179,6 +179,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Web Applications
 
+- [Cachecool](https://cache.cool/) - Self-hosted website builder for small-business sites: pick a finished HTML template, edit the text, images and links, and publish to a subdomain or your own domain. ([MIT](https://github.com/mahyarrezghi/cachecool/blob/main/LICENSE))
 - [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere. ([MIT](https://github.com/cloverleaf/web/blob/master/LICENSE))
 - [Dnote](https://www.getdnote.com/) - A simple command line notebook with multi-device sync and web interface. ([GNU AGPLv3](https://github.com/dnote/dnote/blob/master/licenses/AGPLv3.txt))
 - [DocuSeal](https://www.docuseal.co/) - A platform to fill and sign digital documents. ([GNU AGPLv3](https://github.com/docusealco/docuseal/blob/master/LICENSE))
