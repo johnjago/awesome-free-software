@@ -77,6 +77,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [Signal](https://signal.org/) - Private messaging and calling for desktop, Android, and iOS. ([GNU GPLv3](https://github.com/WhisperSystems/Signal-Android/blob/master/LICENSE))
 - [Tox](https://tox.chat/) - Encrypted and distributed messaging platform with voice, video, and screen sharing. ([GNU GPLv3](https://github.com/TokTok/c-toxcore/blob/master/COPYING))
 - [Tutanota](https://tutanota.com/) - Encrypted email at no cost with support for business accounts. ([GNU GPLv3](https://github.com/tutao/tutanota/blob/master/LICENSE.txt))
+- [yoio](https://yoio.is-a.bot) - Brazilian rule-based chatbot for Android, no AI or LLM, that learns words and researches answers. ([MIT](https://github.com/bitchballout/yoio-bot/blob/main/LICENSE))
 
 ### File Management
 
