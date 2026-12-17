@@ -92,6 +92,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [Sharry](https://eikek.github.io/sharry/) - Convinient file sharing web application that allows you to upload files and get a url back that can then be shared. ([GNU GPLv3+](https://github.com/eikek/sharry/blob/master/LICENSE.txt))
 
 ### Graphics
+- [AI Kantu (AI全能看图王)](https://github.com/tiyinet/kantu) - Lightweight offline Windows image viewer: 118 formats including PSD/HEIC/RAW/DWG/PDF/CBZ, local OCR text extraction, batch resize/convert, strips GPS metadata. 7.3 MB installed, free core features, no ads, no cloud upload.
 
 - [Blender](https://www.blender.org/) - 3D creation suite for modeling, simulation, and animation. ([GNU GPLv2+](https://www.blender.org/about/license/))
 - [ExifCleaner](https://exifcleaner.com/) - GUI app to remove exif metadata from images and videos with simple drag and drop. ([MIT](https://github.com/szTheory/exifcleaner/blob/master/LICENSE))
