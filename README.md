@@ -100,6 +100,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [Krita](https://krita.org) - Painting program made by artists. ([GNU GPLv3](https://phabricator.kde.org/source/krita/browse/master/COPYING))
 - [Pinta](https://pinta-project.com/) - Gtk# clone of Paint.NET. ([MIT](https://github.com/PintaProject/Pinta/blob/master/license-mit.txt))
 - [Piskel](http://www.piskelapp.com/) - Online sprite editor. ([Apache License 2.0](https://github.com/juliandescottes/piskel/blob/master/LICENSE))
+- [tattoo-stencil-preflight](https://github.com/lsustc/tattoo-stencil-preflight) - Zero-dependency Python CLI and local browser preflight for 203/300 DPI thermal tattoo stencil ink coverage, effective DPI, and multi-page sheet tiling. ([MIT](https://github.com/lsustc/tattoo-stencil-preflight/blob/main/LICENSE))
 
 ### IDEs
 
