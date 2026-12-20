@@ -63,6 +63,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [SimpleLocalize](https://github.com/simplelocalize/simplelocalize-cli) - Open source tool for managing i18n keys in software projects.
 - [Localizely](https://github.com/localizely/localizely-cli) - Open source tool that helps you sync localization files between your source code and the Localizely platform. ([MIT](https://github.com/localizely/localizely-cli/blob/main/LICENSE))
 - [Kit CLI](https://github.com/jozu-ai/kitops?tab=readme-ov-file) - Open source MLOps tool that allows you to create, manage, run, and deploy ModelKits using Kitfiles. From packaging new models to deploying existing ones, Kit CLI lets you streamline workflows effortlessly. ([Apache License 2.0](https://github.com/jozu-ai/kitops/blob/main/LICENSE))
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android AI coding & CLI workstation running native ARM64 Codex CLI, an isolated no-root background virtual display, a BYOK Dot/Muse cloud-computer companion, and bundled self-compiling source inside the APK. ([Apache License 2.0](https://github.com/chongyangzhang92-hub/codex-go/blob/main/LICENSE))
 
 ### Communication
 
