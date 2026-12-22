@@ -44,6 +44,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Audio
 
+- [FireVoice](https://firevoice.fabwaseem.com) - Text to speech, voice cloning, dictation and dubbing on your own computer. ([MIT](https://github.com/fabwaseem/firevoice/blob/main/LICENSE))
 - [Audacity](http://www.audacityteam.org/) - Sound recording and post-processing. ([GNU GPLv2+](http://www.audacityteam.org/about/license/))
 - [Ardour](https://ardour.org/) - Digital Audio Workstation (DAW). ([GNU GPLv2](https://ardour.org/copying.html))
 - [Libre.fm](https://libre.fm/) - Stream, download, remix, and share music for free. ([GNU AGPLv3](https://git.gnu.io/gnu/gnu-fm/blob/master/COPYING))
