@@ -202,6 +202,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [Tolgee](https://tolgee.io) - Developer & translator friendly web-based localization platform. ([Apache License 2.0](https://github.com/tolgee/tolgee-platform/blob/main/LICENSE))
 - [Wallabag](https://wallabag.org/en) - Save and classify articles. Read them later. Freely. ([MIT](https://github.com/wallabag/wallabag/blob/master/COPYING.md))
 - [Weblate](https://weblate.org) - Translation management system with version control integration. ([GNU GPLv3](https://github.com/WeblateOrg/weblate/blob/master/COPYING))
+- [Word Atlas](https://github.com/designfuchen/word-atlas) - Visual IELTS and academic English vocabulary web application with 7,298 illustrated entries, UK & US audio, and FSRS spaced repetition. ([MIT](https://github.com/designfuchen/word-atlas/blob/main/LICENSE))
 - [WordPress](https://wordpress.org/) - Blog publishing platform and content management system. ([GNU GPLv2+](https://wordpress.org/about/gpl/))
 
 ### Web Servers
