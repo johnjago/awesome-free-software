@@ -109,6 +109,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 ### Office
 
 - [LibreOffice](https://www.libreoffice.org/) - Office suite with word processor, spreadsheet, and presentation programs. ([MPLv2](https://www.libreoffice.org/about-us/licenses/))
+- [md2nativedocx](https://md2nativedocx.com/) - Converts Markdown to Word and LibreOffice documents on your own computer, keeping Mermaid and PlantUML diagrams as editable shapes instead of images. ([CC0 1.0](https://github.com/nicolasbridelance/md2nativedocx/blob/main/LICENSE))
 - [Open Office](https://github.com/apache/openoffice) - Provides a full featured office productivity suite based on open standards. ([Apache License 2.0](https://github.com/apache/openoffice/blob/trunk/LICENSE))
 - [Zathura](https://git.pwmt.org/pwmt/zathura) - Highly customizable and functional document viewer. It provides a minimalistic and space saving interface as well as an easy usage that mainly focuses on keyboard interaction. ([zlib License](https://git.pwmt.org/pwmt/zathura/raw/master/LICENSE))
 
