@@ -50,6 +50,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [LMMS](https://lmms.io/) - Complete digital audio workstation. ([GNU GPLv2+](https://github.com/LMMS/lmms/blob/master/LICENSE.txt))
 - [mStream](http://mstream.io/) - Suite of software for syncing and streaming music across multiple devices. ([GNU GPLv3](https://github.com/IrosTheBeggar/mStream/blob/master/LICENSE))
 - [Nuclear Music Player](https://nuclear.js.org/) - Streaming music player that finds music from free sources automatically. ([GNU AGPLv3](https://github.com/nukeop/nuclear/blob/master/LICENSE))
+- [StoreScore](https://github.com/office212/StoreScore) - Royalty-free background-music engine that composes original music on-device in the browser and on Android, offline with no account or subscription. ([MIT](https://github.com/office212/StoreScore/blob/main/LICENSE))
 
 ### Command Line Tools
 
@@ -171,6 +172,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [VLC](http://www.videolan.org/vlc/) - Multimedia player that supports a variety of audio and video formats. ([GNU GPLv3](http://www.videolan.org/videolan/))
 - [youtube-dl](https://rg3.github.io/youtube-dl/) - Feature-rich command line program to download videos from YouTube and other video sites. ([Unlicense](https://github.com/rg3/youtube-dl/blob/master/LICENSE))
 - [MPV](https://mpv.io/) - Customizable multimedia player with scripting support. ([GNU GPLv2](https://github.com/mpv-player/mpv/blob/master/LICENSE.GPL/))
+- [NovaCut](https://github.com/office212/NovaCut) - Video editor for the browser and Android with a multi-track timeline, text layers, beat-synced Magic Edit and on-device export. ([MIT](https://github.com/office212/NovaCut/blob/main/LICENSE))
 
 ### Virtualization
 
