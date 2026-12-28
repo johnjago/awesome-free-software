@@ -90,6 +90,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 - [qBittorrent](https://www.qbittorrent.org/) - Easy to use BitTorrent client. ([GNU GPLv2+](https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/COPYING))
 - [Sharry](https://eikek.github.io/sharry/) - Convinient file sharing web application that allows you to upload files and get a url back that can then be shared. ([GNU GPLv3+](https://github.com/eikek/sharry/blob/master/LICENSE.txt))
+- [SWizardNeo](https://github.com/SSStingg/SWizardNeo) - Free macOS app to transfer files to a Nintendo Switch and install games via MTP, DBIbackend, FTP and Hekate USB. UI in 14 languages. ([GNU GPLv3](https://github.com/SSStingg/SWizardNeo/blob/main/LICENSE))
 
 ### Graphics
 
