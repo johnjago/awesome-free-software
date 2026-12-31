@@ -171,6 +171,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 - [VLC](http://www.videolan.org/vlc/) - Multimedia player that supports a variety of audio and video formats. ([GNU GPLv3](http://www.videolan.org/videolan/))
 - [youtube-dl](https://rg3.github.io/youtube-dl/) - Feature-rich command line program to download videos from YouTube and other video sites. ([Unlicense](https://github.com/rg3/youtube-dl/blob/master/LICENSE))
 - [MPV](https://mpv.io/) - Customizable multimedia player with scripting support. ([GNU GPLv2](https://github.com/mpv-player/mpv/blob/master/LICENSE.GPL/))
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app that extracts 192 kbps MP3 audio from videos, with batch processing and an optional trim-before-extract editor. ([MIT](https://github.com/Yang-YTY123/audiograb-video-audio-extractor/blob/main/LICENSE))
 
 ### Virtualization
 
